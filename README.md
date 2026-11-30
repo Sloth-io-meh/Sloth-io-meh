@@ -18,7 +18,7 @@
 
 - 🔭 Currently working on **deep learning for plant disease classification**
 - 🌱 Learning **deep learning** and **RAG (Retrieval-Augmented Generation)**
-- 🎓 Built my first data projects with **Ambition Flow**
+- 🎓 Built data projects with **Ambition Flow**
 
 ### 🛠️ Tech stack
 
